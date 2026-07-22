@@ -1,0 +1,27 @@
+{
+  "0E:BF:13:35:96:F1": {
+    "ip": "172.20.0.1",
+    "vendor": "Randomized / Private Address",
+    "trusted_since": "2026-07-21T13:58:15.664670"
+  },
+  "0A:09:86:0B:A6:1E": {
+    "ip": "172.20.0.64",
+    "vendor": "Randomized / Private Address",
+    "trusted_since": "2026-07-21T13:58:15.664670"
+  },
+  "B8:27:EB:02:16:E5": {
+    "ip": "172.20.0.127",
+    "vendor": "Raspberry Pi Foundation",
+    "trusted_since": "2026-07-21T13:58:15.664670"
+  },
+  "0E:97:41:5C:FA:AB": {
+    "ip": "172.20.0.190",
+    "vendor": "Randomized / Private Address",
+    "trusted_since": "2026-07-21T13:58:15.664670"
+  },
+  "00:50:56:AC:BC:55": {
+    "ip": "172.20.0.75",
+    "vendor": "VMware, Inc. (Virtual Machine)",
+    "trusted_since": "2026-07-21T13:58:15.664670"
+  }
+}
